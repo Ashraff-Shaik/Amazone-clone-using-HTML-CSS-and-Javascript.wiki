@@ -1,1 +1,1 @@
-![]("D:\Ashraff\Amazon clone\images\logo.png")Welcome to the Amazone-clone-using-HTML-CSS-and-Javascript wiki!
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdwglogo.com%2Famazon-logo%2F&psig=AOvVaw2cZ6zA0olB5fQCv_kCbtpH&ust=1701396769082000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMCKtYLT6oIDFQAAAAAdAAAAABAE)
